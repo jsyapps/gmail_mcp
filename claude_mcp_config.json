@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gmail": {
+      "command": "node",
+      "args": ["/Users/jessychen/Desktop/projects/tutoring_crm/gmail_mcp_server/dist/index.js"]
+    }
+  }
+}
